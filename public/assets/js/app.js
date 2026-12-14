@@ -13,15 +13,21 @@
 
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-  // Audio Toggle for Video Background
+  // Audio Toggle for Video Background & Explicit Playback
   const bgVideo = document.getElementById("bg-video");
   const audioToggle = document.getElementById("audio-toggle");
+  if (bgVideo) {
+    bgVideo.play().catch((err) => {
+      console.log("Autoplay blocked or waiting for interaction:", err);
+    });
+  }
   if (bgVideo && audioToggle) {
     const iconMuted = audioToggle.querySelector(".icon-muted");
     const iconUnmuted = audioToggle.querySelector(".icon-unmuted");
 
     audioToggle.addEventListener("click", () => {
       bgVideo.muted = !bgVideo.muted;
+      bgVideo.play().catch(() => {});
       if (bgVideo.muted) {
         iconMuted.classList.remove("hidden");
         iconUnmuted.classList.add("hidden");
