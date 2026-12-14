@@ -14,8 +14,7 @@
 - `scripts/validate.py`: Validation script ensuring `media.json` adheres to required schema.
 
 ## Known Issues / User Feedback
-- User reported background video not displaying correctly across different devices/browsers (Chrome, Brave with Dark Reader, Android Chrome, Opera).
-- Video element requires robust handling across mobile/desktop web views.
+- Fixed video background visibility issue caused by negative `z-index: -1` stacking behind body background. Updated to `z-index: 0` so the fixed video container renders properly.
 
 ## Next Steps for Next Model/Session
 1. Verify video playback behaviour on actual deployed `ralftark.ee` URL or test alternative video formats / poster fallback / container wrappers if autoplay is blocked by specific browser power-saving or data-saver modes.
