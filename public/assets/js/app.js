@@ -13,6 +13,25 @@
 
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  // Audio Toggle for Video Background
+  const bgVideo = document.getElementById("bg-video");
+  const audioToggle = document.getElementById("audio-toggle");
+  if (bgVideo && audioToggle) {
+    const iconMuted = audioToggle.querySelector(".icon-muted");
+    const iconUnmuted = audioToggle.querySelector(".icon-unmuted");
+
+    audioToggle.addEventListener("click", () => {
+      bgVideo.muted = !bgVideo.muted;
+      if (bgVideo.muted) {
+        iconMuted.classList.remove("hidden");
+        iconUnmuted.classList.add("hidden");
+      } else {
+        iconMuted.classList.add("hidden");
+        iconUnmuted.classList.remove("hidden");
+      }
+    });
+  }
+
   let allItems = [];
   let imageItems = [];
   let activeFilter = "all";
