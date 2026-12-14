@@ -27,44 +27,46 @@
     </button>
   </div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <h1 id="site-title">Ralf Tärk</h1>
-        <p id="site-subtitle" class="subtitle">Fotod &amp; Heli</p>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <h1 id="site-title">Ralf Tärk</h1>
+          <p id="site-subtitle" class="subtitle">Fotod &amp; Heli</p>
+        </div>
+        <nav class="filters" aria-label="Meedia filter">
+          <button class="filter-btn active" data-filter="all" type="button">Kõik</button>
+          <button class="filter-btn" data-filter="image" type="button">Fotod</button>
+          <button class="filter-btn" data-filter="audio" type="button">Heli</button>
+        </nav>
       </div>
-      <nav class="filters" aria-label="Meedia filter">
-        <button class="filter-btn active" data-filter="all" type="button">Kõik</button>
-        <button class="filter-btn" data-filter="image" type="button">Fotod</button>
-        <button class="filter-btn" data-filter="audio" type="button">Heli</button>
-      </nav>
+    </header>
+
+    <main class="container">
+      <section id="gallery" class="gallery-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden>
+        Selles vaates ei ole veel ühtegi faili. Lisa pildid või helifailid kausta
+        <code>public/media/</code> ja kirje faili <code>public/data/media.json</code>.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="year"></span> Ralf Tärk &middot; ralftärk.ee</span>
+        <a id="contact-link" href="mailto:ralfipost@gmail.com">ralfipost@gmail.com</a>
+      </div>
+    </footer>
+
+    <!-- Lightbox piltide suurelt vaatamiseks -->
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pildi eelvaade">
+      <button id="lightbox-close" class="lb-btn lb-close" type="button" aria-label="Sulge">&times;</button>
+      <button id="lightbox-prev" class="lb-btn lb-prev" type="button" aria-label="Eelmine">&#8249;</button>
+      <figure class="lb-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button id="lightbox-next" class="lb-btn lb-next" type="button" aria-label="Järgmine">&#8250;</button>
     </div>
-  </header>
-
-  <main class="container">
-    <section id="gallery" class="gallery-grid" aria-live="polite"></section>
-    <p id="empty-state" class="empty-state" hidden>
-      Selles vaates ei ole veel ühtegi faili. Lisa pildid või helifailid kausta
-      <code>public/media/</code> ja kirje faili <code>public/data/media.json</code>.
-    </p>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>&copy; <span id="year"></span> Ralf Tärk &middot; ralftärk.ee</span>
-      <a id="contact-link" href="mailto:ralfipost@gmail.com">ralfipost@gmail.com</a>
-    </div>
-  </footer>
-
-  <!-- Lightbox piltide suurelt vaatamiseks -->
-  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pildi eelvaade">
-    <button id="lightbox-close" class="lb-btn lb-close" type="button" aria-label="Sulge">&times;</button>
-    <button id="lightbox-prev" class="lb-btn lb-prev" type="button" aria-label="Eelmine">&#8249;</button>
-    <figure class="lb-figure">
-      <img id="lightbox-img" src="" alt="">
-      <figcaption id="lightbox-caption"></figcaption>
-    </figure>
-    <button id="lightbox-next" class="lb-btn lb-next" type="button" aria-label="Järgmine">&#8250;</button>
   </div>
 
   <script src="assets/js/app.js" defer></script>
