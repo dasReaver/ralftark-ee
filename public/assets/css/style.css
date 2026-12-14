@@ -12,15 +12,7 @@
 
 /* Stationary Video Background & Overlay */
 .video-background {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  overflow: hidden;
-  z-index: 0;
-  pointer-events: none;
-  background: var(--bg);
+  display: none;
 }
 
 .video-background video {
