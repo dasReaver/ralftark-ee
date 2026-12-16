@@ -16,16 +16,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-1",
-      "type": "image",
-      "title": "proof of address",
-      "category": "fotod",
-      "src": "assets/photos/photo_0001_proof of address.jpg",
-      "thumb": "assets/photos/photo_0001_proof of address.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-3",
       "type": "image",
       "title": "ülo kuure",
