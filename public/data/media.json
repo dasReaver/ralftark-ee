@@ -136,26 +136,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-15",
-      "type": "image",
-      "title": "IDkaart_back",
-      "category": "fotod",
-      "src": "assets/photos/photo_0015_IDkaart_back.jpg",
-      "thumb": "assets/photos/photo_0015_IDkaart_back.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-16",
-      "type": "image",
-      "title": "IDkaart",
-      "category": "fotod",
-      "src": "assets/photos/photo_0016_IDkaart.jpg",
-      "thumb": "assets/photos/photo_0016_IDkaart.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-17",
       "type": "image",
       "title": "20261028_122925",
@@ -512,16 +492,6 @@
       "category": "fotod",
       "src": "assets/photos/photo_0052_kivid.jpg",
       "thumb": "assets/photos/photo_0052_kivid.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-53",
-      "type": "image",
-      "title": "Foto LInkedInni8",
-      "category": "fotod",
-      "src": "assets/photos/photo_0053_Foto LInkedInni8.jfif",
-      "thumb": "assets/photos/photo_0053_Foto LInkedInni8.jfif",
       "date": "2026",
       "description": "Fotogalerii"
     },
@@ -2296,36 +2266,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-231",
-      "type": "image",
-      "title": "passikas200",
-      "category": "fotod",
-      "src": "assets/photos/photo_0231_passikas200.jpg",
-      "thumb": "assets/photos/photo_0231_passikas200.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-232",
-      "type": "image",
-      "title": "passikas400",
-      "category": "fotod",
-      "src": "assets/photos/photo_0232_passikas400.jpg",
-      "thumb": "assets/photos/photo_0232_passikas400.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-233",
-      "type": "image",
-      "title": "artworks-000040766771-y77dsi-t240x240",
-      "category": "fotod",
-      "src": "assets/photos/photo_0233_artworks-000040766771-y77dsi-t240x240.jpg",
-      "thumb": "assets/photos/photo_0233_artworks-000040766771-y77dsi-t240x240.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-234",
       "type": "image",
       "title": "_DSC9043",
@@ -2686,26 +2626,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-270",
-      "type": "image",
-      "title": "passikas",
-      "category": "fotod",
-      "src": "assets/photos/photo_0270_passikas.jpg",
-      "thumb": "assets/photos/photo_0270_passikas.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-271",
-      "type": "image",
-      "title": "Sri-Tang-2.75",
-      "category": "fotod",
-      "src": "assets/photos/photo_0271_Sri-Tang-2.75.jpg",
-      "thumb": "assets/photos/photo_0271_Sri-Tang-2.75.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-272",
       "type": "image",
       "title": "IMG_20190823_152701",
@@ -2742,16 +2662,6 @@
       "category": "fotod",
       "src": "assets/photos/photo_0275_20190817_203916.jpg",
       "thumb": "assets/photos/photo_0275_20190817_203916.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-276",
-      "type": "image",
-      "title": "santex_web",
-      "category": "fotod",
-      "src": "assets/photos/photo_0276_santex_web.jpg",
-      "thumb": "assets/photos/photo_0276_santex_web.jpg",
       "date": "2026",
       "description": "Fotogalerii"
     },
