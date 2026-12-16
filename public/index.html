@@ -1,31 +1,55 @@
 <!DOCTYPE html>
-<html lang="la">
+<html lang="et">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <title>Ralf Tärk — Fotod</title>
-  <meta name="description" content="Ralf Tärk portfoolio ja fotod.">
+  <title>Ralf Tärk</title>
+  <meta name="description" content="Ralf Tärk portfoolio">
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .landing-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      z-index: 10;
+    }
+    .laserhoov-card {
+      display: inline-block;
+      text-decoration: none;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .laserhoov-card:hover {
+      transform: scale(1.03);
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+    .laserhoov-card img {
+      width: 280px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 12px;
+    }
+    .laserhoov-card span {
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+    }
+  </style>
 </head>
 <body>
-  <!-- Stationary Video Background -->
+  <!-- Stationary Video / Image Background -->
   <div class="video-background">
-    <video autoplay muted loop playsinline preload="auto" id="bg-video">
-      <source src="assets/media/bg-video.mp4" type="video/mp4">
-    </video>
     <div class="video-overlay"></div>
-    <button class="audio-toggle-btn" id="audio-toggle" type="button" aria-label="Mutare / Sonus">
-      <svg class="icon-muted" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-        <line x1="23" y1="9" x2="17" y2="15"></line>
-        <line x1="17" y1="9" x2="23" y2="15"></line>
-      </svg>
-      <svg class="icon-unmuted hidden" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-        <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-      </svg>
-    </button>
   </div>
 
   <div class="page-wrapper">
@@ -33,40 +57,26 @@
       <div class="container header-inner">
         <div class="brand">
           <h1 id="site-title">Ralf Tärk</h1>
-          <p id="site-subtitle" class="subtitle">Fotod</p>
+          <p id="site-subtitle" class="subtitle">Portfoolio</p>
         </div>
-        <nav class="filters" aria-label="Filtra">
-          <button class="filter-btn active" data-filter="all" type="button">Kõik</button>
-        </nav>
       </div>
     </header>
 
     <main class="container">
-      <section id="gallery" class="gallery-grid" aria-live="polite"></section>
-      <p id="empty-state" class="empty-state" hidden>
-        Fotod laevad...
-      </p>
+      <div class="landing-center">
+        <a href="gallery.html" class="laserhoov-card">
+          <img src="assets/videos/Laserhoov.jpg" alt="Laserhoov">
+          <span>Laserhoov</span>
+        </a>
+      </div>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <span>&copy; <span id="year"></span> Ralf Tärk</span>
+        <span>&copy; <span id="year">2026</span> Ralf Tärk</span>
         <a id="contact-link" href="mailto:ralfipost@gmail.com">ralfipost@gmail.com</a>
       </div>
     </footer>
-
-    <!-- Lightbox -->
-    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Lightbox">
-      <button id="lightbox-close" class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
-      <button id="lightbox-prev" class="lb-btn lb-prev" type="button" aria-label="Previous">&#8249;</button>
-      <figure class="lb-figure">
-        <img id="lightbox-img" src="" alt="">
-        <figcaption id="lightbox-caption"></figcaption>
-      </figure>
-      <button id="lightbox-next" class="lb-btn lb-next" type="button" aria-label="Next">&#8250;</button>
-    </div>
   </div>
-
-  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

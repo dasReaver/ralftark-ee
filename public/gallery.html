@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Ralf Tärk — Fotod</title>
+  <meta name="description" content="Ralf Tärk fotogalerii.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Stationary Video / Image Background -->
+  <div class="video-background">
+    <div class="video-overlay"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="index.html" style="text-decoration: none; color: inherit;">
+            <h1 id="site-title">Ralf Tärk</h1>
+          </a>
+          <p id="site-subtitle" class="subtitle">Fotod</p>
+        </div>
+        <nav class="filters" aria-label="Filtra">
+          <a href="index.html" class="filter-btn" style="text-decoration: none; display: inline-flex; align-items: center;">← Tagasi</a>
+          <button class="filter-btn active" data-filter="all" type="button">Kõik</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="gallery" class="gallery-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden>
+        Fotod laevad...
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="year">2026</span> Ralf Tärk</span>
+        <a id="contact-link" href="mailto:ralfipost@gmail.com">ralfipost@gmail.com</a>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Lightbox">
+      <button id="lightbox-close" class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+      <button id="lightbox-prev" class="lb-btn lb-prev" type="button" aria-label="Previous">&#8249;</button>
+      <figure class="lb-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button id="lightbox-next" class="lb-btn lb-next" type="button" aria-label="Next">&#8250;</button>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
