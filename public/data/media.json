@@ -26,16 +26,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-2",
-      "type": "image",
-      "title": "Education",
-      "category": "fotod",
-      "src": "assets/photos/photo_0002_Education.jpg",
-      "thumb": "assets/photos/photo_0002_Education.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-3",
       "type": "image",
       "title": "ülo kuure",
