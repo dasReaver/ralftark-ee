@@ -11,7 +11,17 @@
   const lbPrev = document.getElementById("lightbox-prev");
   const lbNext = document.getElementById("lightbox-next");
 
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+    // Password protection check for gallery
+    if (localStorage.getItem("gallery_unlocked") !== "true") {
+      const pwd = prompt("Sisesta parool galerii vaatamiseks:");
+      if (pwd === "ajutine200") {
+        localStorage.setItem("gallery_unlocked", "true");
+      } else {
+        alert("Vale parool!");
+        window.location.href = "index.html";
+        return;
+      }
+    }
 
   // Audio Toggle for Video Background & Explicit Playback
   const bgVideo = document.getElementById("bg-video");
