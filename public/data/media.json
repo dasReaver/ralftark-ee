@@ -516,26 +516,6 @@
       "description": "Fotogalerii"
     },
     {
-      "id": "photo-65",
-      "type": "image",
-      "title": "KleidiKersti2",
-      "category": "fotod",
-      "src": "assets/photos/photo_0065_KleidiKersti2.jpg",
-      "thumb": "assets/photos/photo_0065_KleidiKersti2.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
-      "id": "photo-66",
-      "type": "image",
-      "title": "KleidiKersti",
-      "category": "fotod",
-      "src": "assets/photos/photo_0066_KleidiKersti.jpg",
-      "thumb": "assets/photos/photo_0066_KleidiKersti.jpg",
-      "date": "2026",
-      "description": "Fotogalerii"
-    },
-    {
       "id": "photo-67",
       "type": "image",
       "title": "RAL_5513",
